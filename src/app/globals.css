@@ -4,43 +4,47 @@
 
 @layer base {
   :root {
-    --background: 216 38% 5%; /* #0B0E14 */
-    --foreground: 210 40% 98%;
+    --background: 220 23% 11%; /* #141418 */
+    --foreground: 0 0% 98%;
 
-    --card: 216 28% 8%; /* #0F121A */
-    --card-foreground: 210 40% 98%;
+    --card: 255 255% 255% / 0.05;
+    --card-foreground: 0 0% 98%;
  
-    --popover: 216 38% 5%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 220 23% 11%;
+    --popover-foreground: 0 0% 98%;
  
-    --primary: 233 90% 60%; /* #3A4DF5 */
-    --primary-foreground: 210 40% 98%;
+    --primary: 191 100% 68%; /* #5AE3FF - electric cyan */
+    --primary-foreground: 220 23% 11%;
  
-    --secondary: 217 33% 17%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 220 15% 20%; /* Adjusted for contrast */
+    --secondary-foreground: 0 0% 98%;
  
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 65%;
+    --muted: 220 15% 20%;
+    --muted-foreground: 0 0% 65%; /* #A5A5A5 */
  
-    --accent: 158 82% 52%; /* #18E6A5 */
-    --accent-foreground: 216 38% 5%;
+    --accent: 259 99% 77%; /* #A87EFF - purple glow */
+    --accent-foreground: 220 23% 11%;
  
     --destructive: 0 63% 31%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 217 33% 17%;
-    --input: 217 33% 17%;
-    --ring: 233 90% 60%;
+    --border: 255 255% 255% / 0.1; /* rgba(255, 255, 255, 0.1) */
+    --input: 255 255% 255% / 0.05;
+    --ring: 191 100% 68%;
  
-    --radius: 1.25rem;
+    --radius: 20px;
 
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
+    --chart-1: 191 100% 68%;
+    --chart-2: 259 99% 77%;
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
   }
  
+  .dark {
+    /* Same as root for dark-by-default theme */
+  }
+
   .light {
     --background: 0 0% 100%;
     --foreground: 0 0% 3.9%;
@@ -48,20 +52,20 @@
     --card-foreground: 0 0% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    --primary: 233 90% 60%;
+    --primary: 191 100% 48%; /* Darker for light mode */
     --primary-foreground: 0 0% 98%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 0 0% 9%;
     --muted: 0 0% 96.1%;
     --muted-foreground: 0 0% 45.1%;
-    --accent: 158 82% 52%;
+    --accent: 259 99% 67%; /* Darker for light mode */
     --accent-foreground: 0 0% 9%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 89.8%;
     --input: 0 0% 89.8%;
-    --ring: 233 90% 60%;
-    --radius: 1.25rem;
+    --ring: 191 100% 48%;
+    --radius: 20px;
   }
 }
 
@@ -78,15 +82,15 @@
 
 @layer utilities {
   .text-glow {
-    text-shadow: 0 0 4px hsl(var(--primary)/0.5), 0 0 8px hsl(var(--primary)/0.5);
+    text-shadow: 0 0 4px hsl(var(--primary)/0.8), 0 0 8px hsl(var(--primary)/0.4);
   }
   .text-glow-accent {
-    text-shadow: 0 0 4px hsl(var(--accent)/0.5), 0 0 8px hsl(var(--accent)/0.5);
+    text-shadow: 0 0 4px hsl(var(--accent)/0.8), 0 0 8px hsl(var(--accent)/0.4);
   }
   .button-glow {
-     box-shadow: 0 0 8px hsl(var(--primary)/0.5), 0 0 20px hsl(var(--primary)/0.3);
+     box-shadow: 0 0 12px hsl(var(--primary)/0.5), 0 0 24px hsl(var(--primary)/0.3);
   }
   .button-glow-accent {
-     box-shadow: 0 0 8px hsl(var(--accent)/0.5), 0 0 20px hsl(var(--accent)/0.3);
+     box-shadow: 0 0 12px hsl(var(--accent)/0.5), 0 0 24px hsl(var(--accent)/0.3);
   }
 }
